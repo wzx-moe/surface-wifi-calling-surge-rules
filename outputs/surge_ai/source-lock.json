@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_at_utc": "2026-11-25T14:16:40.061847+00:00",
+  "accepted_at_utc": "2026-12-06T03:15:46.541988+00:00",
   "upstream_repository": "https://github.com/MetaCubeX/meta-rules-dat",
   "upstream_branch": "meta",
   "commit_sha": null,
@@ -14,10 +14,12 @@
   "services": {
     "OpenAI": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/openai.list",
-      "upstream_sha256": "ab4b25c0dd156f34d31c02b91f73384c5bb0f4cc508052906da3b6338c336e80",
-      "upstream_rule_count": 25,
+      "upstream_sha256": "236b29cd8adfd72c3699a87625dc3ab2fcaed673328ffca96e1199f8f4dc60d4",
+      "upstream_rule_count": 29,
       "normalized_upstream_rules": [
         "DOMAIN,browser-intake-datadoghq.com",
+        "DOMAIN,o207216.ingest.sentry.io",
+        "DOMAIN,o207216.ingest.us.sentry.io",
         "DOMAIN,o33249.ingest.sentry.io",
         "DOMAIN,o33249.ingest.us.sentry.io",
         "DOMAIN,openai.qualtrics.com",
@@ -39,12 +41,14 @@
         "DOMAIN-SUFFIX,openai.com",
         "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net",
         "DOMAIN-SUFFIX,openai.org",
+        "DOMAIN-SUFFIX,openaimerge.com",
+        "DOMAIN-SUFFIX,searchgpt.com",
         "DOMAIN-SUFFIX,sora.com",
         "DOMAIN-SUFFIX,turn.livekit.cloud",
         "DOMAIN-WILDCARD,chatgpt-async-webps-prod-?*-[0-9]*.webpubsub.azure.com"
       ],
-      "output_sha256": "3f009afa10a5e81e5fefaa20aaa215e94653d5d3dfe9ae9a2fb12fd19e7ca035",
-      "output_rule_count": 70,
+      "output_sha256": "c67a607af613a2c4daea6bdf93155232b11e2290c5c1453cd3c2c932c7913eab",
+      "output_rule_count": 73,
       "required_cases": 64,
       "regex_translations": [
         {
