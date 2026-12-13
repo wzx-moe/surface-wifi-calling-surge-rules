@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_at_utc": "2026-12-06T03:15:46.541988+00:00",
+  "accepted_at_utc": "2026-12-13T09:41:07.749301+00:00",
   "upstream_repository": "https://github.com/MetaCubeX/meta-rules-dat",
   "upstream_branch": "meta",
   "commit_sha": null,
@@ -92,14 +92,19 @@
     },
     "Antigravity": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list",
-      "upstream_sha256": "abcca8d6d8dca3556b4cd5e5c039873568236840361dab3403dc257c43744820",
-      "upstream_rule_count": 50,
+      "upstream_sha256": "d6a701d0e9c6f2f0e59f1a0ef637d332902b6cffb5ecb836416ab5a766893a91",
+      "upstream_rule_count": 57,
       "normalized_upstream_rules": [
         "DOMAIN,ai.google.dev",
+        "DOMAIN,aicode.clients.google.com",
+        "DOMAIN,aicode.clients6.google.com",
+        "DOMAIN,alkalicore-pa.clients.google.com",
         "DOMAIN,alkalicore-pa.clients6.google.com",
+        "DOMAIN,alkalimakersuite-pa.clients.google.com",
         "DOMAIN,alkalimakersuite-pa.clients6.google.com",
         "DOMAIN,antigravity-pa.googleapis.com",
         "DOMAIN,antigravity.googleapis.com",
+        "DOMAIN,antigravity.static.usercontent.goog",
         "DOMAIN,appsgenaiserver-pa.clients.google.com",
         "DOMAIN,appsgenaiserver-pa.clients6.google.com",
         "DOMAIN,appsgenaiserver-pa.googleapis.com",
@@ -110,6 +115,7 @@
         "DOMAIN,geminiweb-pa.clients6.google.com",
         "DOMAIN,notebooklm-pa.googleapis.com",
         "DOMAIN,notebooklm.googleapis.com",
+        "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com",
         "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com",
         "DOMAIN-SUFFIX,ai.studio",
         "DOMAIN-SUFFIX,aicode.googleapis.com",
@@ -118,6 +124,7 @@
         "DOMAIN-SUFFIX,aistudio.google.com",
         "DOMAIN-SUFFIX,antigravity-unleash.goog",
         "DOMAIN-SUFFIX,antigravity.google",
+        "DOMAIN-SUFFIX,antigravity.google.com",
         "DOMAIN-SUFFIX,bard.google.com",
         "DOMAIN-SUFFIX,deepmind.com",
         "DOMAIN-SUFFIX,deepmind.google",
@@ -146,8 +153,8 @@
         "DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com",
         "DOMAIN-SUFFIX,stitch.withgoogle.com"
       ],
-      "output_sha256": "04173097eccf18673557ef6dfe147100717b7cb4fefa7b84a3ae0d43c7bb9d9a",
-      "output_rule_count": 52,
+      "output_sha256": "3ca49c80cd65ea33c469d405dba497c21603df692a4df224bee233b78c10fc5a",
+      "output_rule_count": 59,
       "required_cases": 8,
       "regex_translations": []
     }
