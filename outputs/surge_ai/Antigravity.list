@@ -1,10 +1,10 @@
 # Antigravity | Surge RULE-SET | domain routing only
 # Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list
-# Source SHA256: d6a701d0e9c6f2f0e59f1a0ef637d332902b6cffb5ecb836416ab5a766893a91
+# Source SHA256: dbfa0d450e0980d4e4f5af7b014e259536d2457158d6f66430896bdf84d8adb5
 # Adapter and exact supplements: maintenance/ai_source/
 # Updates are published only after syntax, coverage and size checks pass.
 # No unsupported upstream regex or policy field is passed through.
-# Rule count: 59
+# Rule count: 60
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
