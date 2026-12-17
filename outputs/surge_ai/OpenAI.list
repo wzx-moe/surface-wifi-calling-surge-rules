@@ -1,10 +1,10 @@
 # OpenAI | Surge RULE-SET | domain routing only
 # Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/openai.list
-# Source SHA256: 236b29cd8adfd72c3699a87625dc3ab2fcaed673328ffca96e1199f8f4dc60d4
+# Source SHA256: 56c35e7c8aee133bcfe50aacbec379addc47d59a3309693fcffeb498e3a45825
 # Adapter and exact supplements: maintenance/ai_source/
 # Updates are published only after syntax, coverage and size checks pass.
 # Native DOMAIN-WILDCARD translation is documented in source-lock.json.
-# Rule count: 73
+# Rule count: 74
 DOMAIN,android.chat.openai.com
 DOMAIN,auth0.openai.com
 DOMAIN,browser-intake-datadoghq.com
@@ -70,6 +70,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,segment.io

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_at_utc": "2026-12-16T09:50:58.119517+00:00",
+  "accepted_at_utc": "2026-12-17T02:27:30.286652+00:00",
   "upstream_repository": "https://github.com/MetaCubeX/meta-rules-dat",
   "upstream_branch": "meta",
   "commit_sha": null,
@@ -14,8 +14,8 @@
   "services": {
     "OpenAI": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/openai.list",
-      "upstream_sha256": "236b29cd8adfd72c3699a87625dc3ab2fcaed673328ffca96e1199f8f4dc60d4",
-      "upstream_rule_count": 29,
+      "upstream_sha256": "56c35e7c8aee133bcfe50aacbec379addc47d59a3309693fcffeb498e3a45825",
+      "upstream_rule_count": 30,
       "normalized_upstream_rules": [
         "DOMAIN,browser-intake-datadoghq.com",
         "DOMAIN,o207216.ingest.sentry.io",
@@ -41,14 +41,15 @@
         "DOMAIN-SUFFIX,openai.com",
         "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net",
         "DOMAIN-SUFFIX,openai.org",
+        "DOMAIN-SUFFIX,openaifoundation.org",
         "DOMAIN-SUFFIX,openaimerge.com",
         "DOMAIN-SUFFIX,searchgpt.com",
         "DOMAIN-SUFFIX,sora.com",
         "DOMAIN-SUFFIX,turn.livekit.cloud",
         "DOMAIN-WILDCARD,chatgpt-async-webps-prod-?*-[0-9]*.webpubsub.azure.com"
       ],
-      "output_sha256": "c67a607af613a2c4daea6bdf93155232b11e2290c5c1453cd3c2c932c7913eab",
-      "output_rule_count": 73,
+      "output_sha256": "81d7f818b5a8590884171c59ea0e755fba3cfaab31aee6c8ca77ed127a4f6526",
+      "output_rule_count": 74,
       "required_cases": 64,
       "regex_translations": [
         {
