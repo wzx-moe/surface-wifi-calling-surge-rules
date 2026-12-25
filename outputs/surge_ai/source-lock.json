@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_at_utc": "2026-12-17T02:27:30.286652+00:00",
+  "accepted_at_utc": "2026-12-25T02:35:58.431069+00:00",
   "upstream_repository": "https://github.com/MetaCubeX/meta-rules-dat",
   "upstream_branch": "meta",
   "commit_sha": null,
@@ -14,7 +14,7 @@
   "services": {
     "OpenAI": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/openai.list",
-      "upstream_sha256": "56c35e7c8aee133bcfe50aacbec379addc47d59a3309693fcffeb498e3a45825",
+      "upstream_sha256": "5035e4d092bca2bb8146294e76d68bf571e4f953223a9cb3e8dd5295191df67f",
       "upstream_rule_count": 30,
       "normalized_upstream_rules": [
         "DOMAIN,browser-intake-datadoghq.com",
@@ -48,7 +48,7 @@
         "DOMAIN-SUFFIX,turn.livekit.cloud",
         "DOMAIN-WILDCARD,chatgpt-async-webps-prod-?*-[0-9]*.webpubsub.azure.com"
       ],
-      "output_sha256": "81d7f818b5a8590884171c59ea0e755fba3cfaab31aee6c8ca77ed127a4f6526",
+      "output_sha256": "7d7645a4db2a2a6ff8ca29c648d036f7526f950ca8b1046df593b83430ba3116",
       "output_rule_count": 74,
       "required_cases": 64,
       "regex_translations": [
@@ -61,7 +61,7 @@
     },
     "Claude": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/anthropic.list",
-      "upstream_sha256": "3ca6cf7858c12a273c149326cc90086e20c5121188b112fb7c55f3d4f6911cd2",
+      "upstream_sha256": "34460b6b484c5b465085cdf5d89eb38304874c83c22a6147ceab19a1ff545079",
       "upstream_rule_count": 21,
       "normalized_upstream_rules": [
         "DOMAIN,http-intake.logs.us5.datadoghq.com",
@@ -86,14 +86,14 @@
         "DOMAIN-SUFFIX,claudestudio.com",
         "DOMAIN-SUFFIX,claudeusercontent.com"
       ],
-      "output_sha256": "9fbdabc57732dd09051767ce21f3ccaaea496d7b19c3d696ccae0cccfdc11fea",
+      "output_sha256": "1562ad301030f19cfdf7d60e41f6a8bd130841034b1edea58c03aabd60b003a9",
       "output_rule_count": 25,
       "required_cases": 21,
       "regex_translations": []
     },
     "Antigravity": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list",
-      "upstream_sha256": "dbfa0d450e0980d4e4f5af7b014e259536d2457158d6f66430896bdf84d8adb5",
+      "upstream_sha256": "778905ad784a8855cb2ef3a8e721d251fb8d21d0126c83ba0d4f548f424328e9",
       "upstream_rule_count": 58,
       "normalized_upstream_rules": [
         "DOMAIN,ai.google.dev",
@@ -155,7 +155,7 @@
         "DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com",
         "DOMAIN-SUFFIX,stitch.withgoogle.com"
       ],
-      "output_sha256": "9ced527a9d7b908e99fe78eb61a71017ec4737be6f046645c38373a021eaa64b",
+      "output_sha256": "ee2778f24a456d1f32c8464f3a81fc169cd22c0a1119be72b15ab5c072e18be9",
       "output_rule_count": 60,
       "required_cases": 8,
       "regex_translations": []

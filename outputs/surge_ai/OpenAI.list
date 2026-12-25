@@ -1,6 +1,6 @@
 # OpenAI | Surge RULE-SET | domain routing only
 # Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/openai.list
-# Source SHA256: 56c35e7c8aee133bcfe50aacbec379addc47d59a3309693fcffeb498e3a45825
+# Source SHA256: 5035e4d092bca2bb8146294e76d68bf571e4f953223a9cb3e8dd5295191df67f
 # Adapter and exact supplements: maintenance/ai_source/
 # Updates are published only after syntax, coverage and size checks pass.
 # Native DOMAIN-WILDCARD translation is documented in source-lock.json.

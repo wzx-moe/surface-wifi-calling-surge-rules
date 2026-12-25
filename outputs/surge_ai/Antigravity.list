@@ -1,6 +1,6 @@
 # Antigravity | Surge RULE-SET | domain routing only
 # Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list
-# Source SHA256: dbfa0d450e0980d4e4f5af7b014e259536d2457158d6f66430896bdf84d8adb5
+# Source SHA256: 778905ad784a8855cb2ef3a8e721d251fb8d21d0126c83ba0d4f548f424328e9
 # Adapter and exact supplements: maintenance/ai_source/
 # Updates are published only after syntax, coverage and size checks pass.
 # No unsupported upstream regex or policy field is passed through.

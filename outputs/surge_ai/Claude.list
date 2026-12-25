@@ -1,6 +1,6 @@
 # Claude | Surge RULE-SET | domain routing only
 # Upstream: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/anthropic.list
-# Source SHA256: 3ca6cf7858c12a273c149326cc90086e20c5121188b112fb7c55f3d4f6911cd2
+# Source SHA256: 34460b6b484c5b465085cdf5d89eb38304874c83c22a6147ceab19a1ff545079
 # Adapter and exact supplements: maintenance/ai_source/
 # Updates are published only after syntax, coverage and size checks pass.
 # No unsupported upstream regex or policy field is passed through.
