@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_at_utc": "2026-12-26T02:21:27.399254+00:00",
+  "accepted_at_utc": "2026-12-30T02:42:19.972306+00:00",
   "upstream_repository": "https://github.com/MetaCubeX/meta-rules-dat",
   "upstream_branch": "meta",
   "commit_sha": null,
@@ -93,8 +93,8 @@
     },
     "Antigravity": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list",
-      "upstream_sha256": "8e8bcd438868b1e0c89af47d50354476bd4aeea775521a1b1799c719b28d9582",
-      "upstream_rule_count": 61,
+      "upstream_sha256": "14cc311fae534e60b0e9d34378cab05fc517ef7c0bbbdf0ca1a994308e9815c8",
+      "upstream_rule_count": 63,
       "normalized_upstream_rules": [
         "DOMAIN,aicode.clients.google.com",
         "DOMAIN,aicode.clients6.google.com",
@@ -125,6 +125,7 @@
         "DOMAIN,notebooklm.googleapis.com",
         "DOMAIN,proactivebackend-pa.googleapis.com",
         "DOMAIN,robinfrontend-pa.googleapis.com",
+        "DOMAIN,stitch.googleapis.com",
         "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com",
         "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com",
         "DOMAIN-SUFFIX,ai.dev",
@@ -156,10 +157,11 @@
         "DOMAIN-SUFFIX,notebooklm.google.com",
         "DOMAIN-SUFFIX,opal.google",
         "DOMAIN-SUFFIX,opal.google.com",
+        "DOMAIN-SUFFIX,stitch.google.com",
         "DOMAIN-SUFFIX,stitch.withgoogle.com"
       ],
-      "output_sha256": "5c497944bb206092b207b17be9beac4ef5d4a872a72b4db202aeaa42bae56ebd",
-      "output_rule_count": 63,
+      "output_sha256": "2709fed63576aa1306163ca84e2915dcc1076fee4060e8d22d768087605211c5",
+      "output_rule_count": 65,
       "required_cases": 8,
       "regex_translations": []
     }
