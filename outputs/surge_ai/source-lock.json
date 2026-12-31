@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_at_utc": "2026-12-30T02:42:19.972306+00:00",
+  "accepted_at_utc": "2026-12-31T02:43:44.718622+00:00",
   "upstream_repository": "https://github.com/MetaCubeX/meta-rules-dat",
   "upstream_branch": "meta",
   "commit_sha": null,
@@ -93,8 +93,8 @@
     },
     "Antigravity": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google-gemini.list",
-      "upstream_sha256": "14cc311fae534e60b0e9d34378cab05fc517ef7c0bbbdf0ca1a994308e9815c8",
-      "upstream_rule_count": 63,
+      "upstream_sha256": "85d7ecd8fe94349bcbf2ba2800f474aa658b1a10dc34eaed9021eafce9809986",
+      "upstream_rule_count": 64,
       "normalized_upstream_rules": [
         "DOMAIN,aicode.clients.google.com",
         "DOMAIN,aicode.clients6.google.com",
@@ -146,6 +146,7 @@
         "DOMAIN-SUFFIX,gemini.gstatic.com",
         "DOMAIN-SUFFIX,gemma.ai",
         "DOMAIN-SUFFIX,generativeai.google",
+        "DOMAIN-SUFFIX,google.ai",
         "DOMAIN-SUFFIX,jules.google",
         "DOMAIN-SUFFIX,jules.google.com",
         "DOMAIN-SUFFIX,labs.google",
@@ -160,8 +161,8 @@
         "DOMAIN-SUFFIX,stitch.google.com",
         "DOMAIN-SUFFIX,stitch.withgoogle.com"
       ],
-      "output_sha256": "2709fed63576aa1306163ca84e2915dcc1076fee4060e8d22d768087605211c5",
-      "output_rule_count": 65,
+      "output_sha256": "dcedd76ee6a200280fad6cde08e75bd75e96d5d0588f3f9e9434ff8709793f93",
+      "output_rule_count": 66,
       "required_cases": 8,
       "regex_translations": []
     }
